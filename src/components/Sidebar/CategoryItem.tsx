@@ -21,7 +21,6 @@ export const CategoryItem = ({
         <ImagePlaceholder size={24} />
       </div>
       <span className={styles.categoryName}>{name}</span>
-      <span className={styles.arrow}>&gt;</span>
     </div>
   );
 };

@@ -14,7 +14,7 @@ export const CategoryContent = ({ category }: CategoryContentProps) => {
     return (
       <div className={styles.content}>
         <div className={styles.emptyState}>
-          {language === "ru" ? "Выберите категорию" : "Kategoriyani tanlang"}
+          <div className={styles.photoPlaceholder}></div>
         </div>
       </div>
     );

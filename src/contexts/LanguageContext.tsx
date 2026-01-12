@@ -15,15 +15,23 @@ const LanguageContext = createContext<LanguageContextType | undefined>(
 const translations: Record<Language, Record<string, string>> = {
   ru: {
     logo: "LOGO",
-    selectLanguage: "Язык",
-    ru: "РУ",
-    uz: "УЗ",
+    about: "О нас",
+    contacts: "Контакты",
+    delivery: "Доставка",
+    warranty: "Гарантия",
+    selectCategory: "Выберите категорию",
+    ru: "Ру",
+    uz: "O'z",
   },
   uz: {
     logo: "LOGO",
-    selectLanguage: "Til",
-    ru: "РУ",
-    uz: "УЗ",
+    about: "Biz haqimizda",
+    contacts: "Kontaktlar",
+    delivery: "Yetkazib berish",
+    warranty: "Kafolat",
+    selectCategory: "Kategoriyani tanlang",
+    ru: "Ру",
+    uz: "O'z",
   },
 };
 

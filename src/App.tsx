@@ -9,9 +9,7 @@ import { Category } from "./types";
 import { LanguageProvider } from "./contexts/LanguageContext";
 
 function App() {
-  const [activeCategoryId, setActiveCategoryId] = useState<string>(
-    categories[0]?.id || ""
-  );
+  const [activeCategoryId, setActiveCategoryId] = useState<string>("");
 
   const activeCategory: Category | null =
     categories.find((cat) => cat.id === activeCategoryId) || null;
@@ -19,13 +17,13 @@ function App() {
   return (
     <LanguageProvider>
       <Layout>
-        <Navbar
-          categories={categories}
-          activeCategoryId={activeCategoryId}
-          onCategorySelect={setActiveCategoryId}
-        />
+        <Navbar />
         <MainContainer>
-          <Sidebar category={activeCategory} />
+          <Sidebar
+            categories={categories}
+            activeCategoryId={activeCategoryId}
+            onCategorySelect={setActiveCategoryId}
+          />
           <CategoryContent category={activeCategory} />
         </MainContainer>
       </Layout>

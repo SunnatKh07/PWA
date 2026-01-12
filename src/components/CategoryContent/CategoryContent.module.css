@@ -1,0 +1,32 @@
+.content {
+  flex: 1;
+  padding: 32px 48px;
+  overflow-y: auto;
+  height: calc(100vh - 73px);
+  background: linear-gradient(to bottom, #ffffff 0%, #fffef5 100%);
+}
+
+.categoryTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 3px solid #ffd700;
+}
+
+.subcategoriesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 32px;
+}
+
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 18px;
+  color: #999999;
+  font-weight: 500;
+}

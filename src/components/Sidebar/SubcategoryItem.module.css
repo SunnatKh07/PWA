@@ -1,0 +1,30 @@
+.subcategoryItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.subcategoryItem:hover {
+  background-color: #fff9e6;
+  transform: translateX(4px);
+}
+
+.subcategoryName {
+  font-size: 14px;
+  color: #333333;
+  font-weight: 400;
+}
+
+.arrow {
+  font-size: 14px;
+  color: #999999;
+  opacity: 0;
+}
+
+.subcategoryItem:hover .arrow {
+  opacity: 1;
+  color: #ffd700;
+}

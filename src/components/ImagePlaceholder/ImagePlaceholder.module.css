@@ -1,0 +1,6 @@
+.placeholder {
+  background-color: #ff0000;
+  flex-shrink: 0;
+  width: var(--size, 100px);
+  height: var(--size, 100px);
+}

@@ -8,5 +8,7 @@ export interface Category {
 export interface Subcategory {
   id: string;
   name: string;
+  nameUz?: string;
   items: string[];
+  itemsUz?: string[];
 }

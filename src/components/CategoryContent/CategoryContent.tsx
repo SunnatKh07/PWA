@@ -31,7 +31,9 @@ export const CategoryContent = ({ category }: CategoryContentProps) => {
           <SubcategoryColumn
             key={subcategory.id}
             name={subcategory.name}
+            nameUz={subcategory.nameUz}
             items={subcategory.items}
+            itemsUz={subcategory.itemsUz}
           />
         ))}
       </div>

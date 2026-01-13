@@ -28,6 +28,7 @@ export const Sidebar = ({
             <CategoryItem
               key={category.id}
               name={categoryName}
+              categoryId={category.id}
               isActive={category.id === activeCategoryId}
               onClick={() => onCategorySelect(category.id)}
             />
